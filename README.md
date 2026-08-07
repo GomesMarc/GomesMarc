@@ -40,7 +40,7 @@ Currently working at **Cielo**, where I develop technology solutions to improve 
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,git,github,vscode,aws,docker,linux" />
+<img src="https://skillicons.dev/icons?i=python,git,github,vscode,aws,linux" />
 
 <br><br>
 
